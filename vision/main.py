@@ -1,5 +1,4 @@
 import cv2
-from matplotlib import pyplot as plt
 import pytesseract
 from PIL import Image
 import numpy as np
@@ -9,7 +8,7 @@ import pandas as pd
 
 def main():
 
-    pytesseract.pytesseract.tesseract_cmd = "/opt/homebrew/bin/tesseract"
+    pytesseract.pytesseract.tesseract_cmd = "/opt/homebrew/bin/tesseract" # Nota: Cambiar esta ruta según el sistema operativo (ej. C:\Program Files\Tesseract-OCR\tesseract.exe en Windows)
 
     img = cv2.imread("apollo 11 ascent timeline.webp")
 
